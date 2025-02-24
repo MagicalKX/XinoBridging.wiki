@@ -19,3 +19,9 @@ ChestBlock
 **Criteria: The first block is the block you want to set up, and the others are any of the player's items**
 
 You can change your gamemode to creative place!
+
+TimePointBlock
+
+**This function block is mainly used to start the countdown when the player steps on it, and if you step on it again, the countdown will stop**
+
+You can change your gamemode to creative place!
