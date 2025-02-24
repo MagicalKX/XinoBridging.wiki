@@ -22,6 +22,8 @@ You can change your gamemode to creative place!
 
 TimePointBlock
 
-**This function block is mainly used to start the countdown when the player steps on it, and if you step on it again, the countdown will stop**
+**The countdown starts when the player stands on the start block you set, but ends when they step on the end block you set, and can be set to enable features that are compatible with the victory block**
+
+***Criteria: If Compatibility with Victory Blocks is enabled, the end block must be placed one block below the victory block**
 
 You can change your gamemode to creative place!
